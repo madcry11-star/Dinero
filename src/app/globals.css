@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #F4F8F6; color: #1B2B34; -webkit-tap-highlight-color: transparent; }
+body { min-height: 100dvh; padding-top: env(safe-area-inset-top); }
+input { font-size: 16px; } /* evita el zoom automático en el celular */
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
